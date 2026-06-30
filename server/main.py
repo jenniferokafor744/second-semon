@@ -47,4 +47,4 @@ def get_palette(request: MoodRequest):
 
 @app.get("/moods")
 def list_moods():
-    return {"available_moods": list(PALETTES.keys())}
+    return {"available_moods": list(PALETTES.keys())} 
